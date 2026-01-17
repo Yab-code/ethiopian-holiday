@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethiopian Holidays</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Ethiopian Holidays</h1>
+      <p class="site-sub">Browse public holidays and view details</p>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="list-panel">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search holidays..." aria-label="Search holidays">
+        <button id="refreshBtn" class="btn">Reset</button>
+      </div>
+
+      <div id="holidayList" class="cards">
+        <!-- holiday cards injected here -->
+      </div>
+    </section>
+
+    <aside class="detail-panel" aria-live="polite">
+      <div class="detail-card">
+        <h2 class="detail-title">Holiday Details</h2>
+        <div class="detail-body">
+          <p><strong>Name:</strong> <span id="name">—</span></p>
+          <p><strong>Date:</strong> <span id="date">—</span></p>
+          <p><strong>Description:</strong> <span id="description">—</span></p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Go to <a href="calendar.html">Calendar</a> or <a href="index.html">Home</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

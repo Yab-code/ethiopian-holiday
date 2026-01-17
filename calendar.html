@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethiopian Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Ethiopian Calendar</h1>
+      <p class="site-sub">View months and public holidays</p>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="list-panel">
+      <div class="calendar-card">
+        <div class="calendar-head">
+          <button id="prevMonth" class="nav-btn">‹</button>
+          <div class="month-label" id="monthLabel">Month</div>
+          <button id="nextMonth" class="nav-btn">›</button>
+        </div>
+        <div class="calendar-grid" id="calendarGrid">
+          <!-- calendar cells injected here -->
+        </div>
+      </div>
+    </section>
+
+    <aside class="detail-panel" aria-live="polite">
+      <div class="detail-card">
+        <h2 class="detail-title">Holiday Details</h2>
+        <div class="detail-body">
+          <p><strong>Name:</strong> <span id="name">—</span></p>
+          <p><strong>Date:</strong> <span id="date">—</span></p>
+          <p><strong>Description:</strong> <span id="description">—</span></p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Go to <a href="holidays.html">Holidays</a> or <a href="index.html">Home</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

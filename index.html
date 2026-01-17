@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ethiopian Public Holidays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Ethiopian Public Holidays <span class="flag">🇪🇹</span></h1>
+            <p class="site-sub">A clean, minimal viewer of national holidays.</p>
+        </div>
+    </header>
+
+
+
+
+    <main class="container" style="padding:40px 20px;text-align:center;">
+        <h2 style="margin-bottom:14px;font-weight:600">Welcome — Choose a view</h2>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+            <a class="btn" href="calendar.html">Open Calendar</a>
+            <a class="btn" href="holidays.html">Browse Holidays</a>
+        </div>
+        <p style="margin-top:18px;color:var(--muted)">You can switch between calendar and holiday list pages.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© <span id="year"></span> Ethiopian Holidays</div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="script.js"></script>
+</body>
+</html>
